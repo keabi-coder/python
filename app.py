@@ -4,7 +4,7 @@ import streamlit as st
 st.title("Simple Streamlit Demo 🚀")
 
 # Text
-st.write("This is your first Streamlit app!")
+st.write("This is your first python private repo app!")
 
 # Input
 name = st.text_input("Enter your name:")
